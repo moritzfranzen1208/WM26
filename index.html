@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WM 2026 · Kanada · Mexiko · USA – Live-Dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'&gt;&lt;text y='80' font-size='80'&gt;⚽&lt;/text&gt;&lt;/svg&gt;">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-stripes"><span class="st st-green"></span><span class="st st-red"></span><span class="st st-blue"></span></div>
+  <div class="topbar-inner">
+    <a class="brand" href="#/spielplan">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <defs><linearGradient id="bg26" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#00B140"/><stop offset=".5" stop-color="#D50032"/><stop offset="1" stop-color="#0050D8"/>
+        </linearGradient></defs>
+        <circle cx="32" cy="32" r="30" fill="none" stroke="url(#bg26)" stroke-width="4"/>
+        <text x="32" y="42" text-anchor="middle" font-family="Archivo Black, sans-serif" font-size="26" fill="#fff">26</text>
+      </svg>
+      <span class="brand-text">FIFA WORLD CUP <strong>26™</strong><small>Kanada · Mexiko · USA</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#/spielplan" data-nav="spielplan">Spielplan</a>
+      <a href="#/gruppen" data-nav="gruppen">Gruppen</a>
+      <a href="#/baum" data-nav="baum">Turnierbaum</a>
+      <a href="#/teams" data-nav="teams">Teams</a>
+    </nav>
+  </div>
+</header>
+
+<main id="app">
+  <div class="loading"><div class="ball">⚽</div><p>Lade WM-Daten …</p></div>
+</main>
+
+<footer class="footer">
+  <p>Inoffizielles Fan-Dashboard zur FIFA Fussball-WM 2026™ · Live-Daten: <a href="https://www.openligadb.de" target="_blank" rel="noopener">OpenLigaDB</a> · Kader: Wikipedia (Stand 12.06.2026) · Alle Zeiten in deutscher Zeit (MESZ)</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
